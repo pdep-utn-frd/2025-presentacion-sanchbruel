@@ -1,21 +1,21 @@
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Trabajo+Practico+Nº0" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Trabajo+Práctico+Nº0" alt="Typing SVG" />
 
 # Mi presentacíon:
-### **Cosas sobre mi:**
+### **Cosas sobre mí:**
 Me llamo **_Bruno Manuel Ruiz Sancho_**
-,Soy estudiante de la carrera de **_Ingenieria en Sistemas de Información_**
-,Soy de Capilla Del Señor, Partido de exaltacion de la cruz.
+,Soy estudiante de la carrera de **_Ingeniería en Sistemas de Información_**
+,Soy de **_Capilla Del Señor_**, Partido de Exaltación de la Cruz.
 Tengo 20 años y actualmente me encuentro cursando mi segundo año de la carrera.
 Este año estoy cursando 6 materias del plan de estudio, siendo estas:
-- Analisis Matematico I
-- Sintaxis y Semantica de los Lenguajes
-- Paradigmas de la programacion
-- Ingles II
-- Analisis de Sistemas
+- Análisis Matemático I
+- Sintaxis y Semántica de los Lenguajes
+- Paradigmas de la programación
+- Inglés II
+- Análisis de Sistemas
 - Arquitectura de computadoras
 
 ### Pasatiempos:
-Como pasatiempos que tengo esta el hacer deporte (por cuestiones de horarios lo estoy dejando un poco de lado), hacer gimnasio, jugar a las cartas
+Como pasatiempos que tengo esta el hacer deporte (por cuestiones de horarios lo estoy dejando un poco de lado), ir al gimnasio, jugar a las cartas
 y jugar a los juegos de computadora.
 
 >[!TIP] 
